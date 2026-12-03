@@ -20,8 +20,8 @@ import {
   ExternalLink,
 } from 'lucide-react';
 
-const WHATSAPP_NUMBER = '5493571000000'; // Reemplazar por número real con código de país
-const INSTAGRAM_URL = 'https://www.instagram.com/'; // Reemplazar por el perfil real de Instagram
+const WHATSAPP_NUMBER = '5493571560641';
+const INSTAGRAM_URL = 'https://www.instagram.com/juampichulo87/';
 const AUTOPLAY_MS = 7000;
 const MASONRY_SHUFFLE_MS = 15000;
 const MASONRY_VISIBLE_COUNT = 12; // Cantidad visible a la vez cuando está en "Todos" (útil si cargás 50+)
